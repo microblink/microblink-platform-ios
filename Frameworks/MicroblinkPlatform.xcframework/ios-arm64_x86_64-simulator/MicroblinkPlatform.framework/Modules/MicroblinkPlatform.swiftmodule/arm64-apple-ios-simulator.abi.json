@@ -9694,56 +9694,63 @@
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 1556,
+      "offset": 1463,
+      "length": 9,
+      "value": "\"Unknown\""
+    },
+    {
+      "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
+      "kind": "StringLiteral",
+      "offset": 1813,
       "length": 44,
       "value": "\"ServiceUnsupportedDocumentTransactionError\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 1648,
+      "offset": 1905,
       "length": 37,
       "value": "\"InvalidDocumentTypeTransactionError\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 1731,
+      "offset": 1988,
       "length": 35,
       "value": "\"ServiceProcessingTransactionError\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 1810,
+      "offset": 2067,
       "length": 33,
       "value": "\"MissingDocumentTransactionError\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 1890,
+      "offset": 2147,
       "length": 36,
       "value": "\"InvalidContentTypeTransactionError\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 1959,
+      "offset": 2216,
       "length": 22,
       "value": "\"UnsupportedByLicense\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 2016,
+      "offset": 2273,
       "length": 24,
       "value": "\"BarcodeDetectionFailed\""
     },
     {
       "filePath": "\/opt\/jenkins-ios-armini4\/E0\/idv-ios\/MicroblinkPlatform\/MicroblinkPlatform\/Models\/ErrorDetails.swift",
       "kind": "StringLiteral",
-      "offset": 2060,
+      "offset": 2317,
       "length": 9,
       "value": "\"Unknown\""
     },
