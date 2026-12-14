@@ -10,11 +10,11 @@
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/Info.plist</key>
 		<data>
-		G0eKFqde9XrACMdV5789QWHCJlc=
+		WRq6/AV95daQYnBmfbMmrW4/gE4=
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/MicroblinkPlatform</key>
 		<data>
-		kWofwvDxJCL546nwcp8JGLpL6LI=
+		RbnHt3IGobY9h9Wu3w/Jl3LFrvU=
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/Modules/MicroblinkPlatform.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/_CodeSignature/CodeResources</key>
 		<data>
-		mPr4toI49TeF/AjZUO84WhsvZsI=
+		oM6X0TqiJTDEqUaAwSLY1hwLdJw=
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -55,11 +55,11 @@
 		</data>
 		<key>ios-arm64/MicroblinkPlatform.framework/Info.plist</key>
 		<data>
-		J+Vdl+eA5tP+5YpYIMoU5cw9LXw=
+		sYLIZbM6GxeXhVZX18to/JV6dBY=
 		</data>
 		<key>ios-arm64/MicroblinkPlatform.framework/MicroblinkPlatform</key>
 		<data>
-		ZZbkO5FHkVs6kFMVzRy/ZTJWhp4=
+		oR2rJ/DNMoW5u7m7wZrJWdfOt7g=
 		</data>
 		<key>ios-arm64/MicroblinkPlatform.framework/Modules/MicroblinkPlatform.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -104,14 +104,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PmMW4y/VQXECkMkJZcLN0xCNaO3YYTUlA0Xmqu/JiE0=
+			dL7U3Z+RQPsaZkqUCjT7zvev1KIR0c8QMjT70KlpYoE=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/MicroblinkPlatform</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ihbSCQfhTjisluiaEnuhBD/dXBwWOJn8sdHTbGxQQk4=
+			Zd09Cok/jalXfVVqhCvdAgZUfvF0oQ/8fBu9EEiFakU=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/Modules/MicroblinkPlatform.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -153,7 +153,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uN/OYBl5ud2zfmBhcttbUEVKnXr9tXl4/YyQjHbke9E=
+			zmbmjYH5ocIXQP8fXv1mqclMNTnNtu/HrujFD9rYGWE=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/MicroblinkPlatform.framework/en.lproj/Localizable.strings</key>
@@ -176,14 +176,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EG3Df8dzLhv/XqJ3EfMBHxdwskPp8eDZuN6QH43GwS8=
+			1YL9N5VEGG1e0mSCtZa8Qp1FhYxJeDNqfTfYQreH5Dw=
 			</data>
 		</dict>
 		<key>ios-arm64/MicroblinkPlatform.framework/MicroblinkPlatform</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JZZY3x7/KdTbQ96cM/rVkyaZ4/KYcarol0GfogCbtG0=
+			pjFAZZZs5MJBCFQfENRr7cWErZS/gGh27T1POdJv+Lc=
 			</data>
 		</dict>
 		<key>ios-arm64/MicroblinkPlatform.framework/Modules/MicroblinkPlatform.swiftmodule/arm64-apple-ios.abi.json</key>

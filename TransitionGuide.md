@@ -1,5 +1,8 @@
 # Transition Guide
 
+## v2.0.1
+- No changes
+
 ## v2.0.0
 This guide covers migration from Microblink Platform iOS v1.x.x to v2.0.0. Version 2 separates workflow execution from the standard UI and starts an existing transaction using an `sdkConfiguration` token.
 

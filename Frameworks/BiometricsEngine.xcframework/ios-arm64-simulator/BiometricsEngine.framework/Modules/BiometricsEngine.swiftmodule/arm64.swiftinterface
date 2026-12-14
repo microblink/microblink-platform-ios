@@ -209,11 +209,22 @@ public struct LightingThresholds : Swift::Sendable {
   public var tooBrightThreshold: Swift::Float
   public init()
 }
+public enum MovementGuidance : Swift::UInt8, Swift::Sendable {
+  case disabled
+  case whenDistanceUnchanged
+  case always
+  public init?(rawValue: Swift::UInt8)
+  public typealias RawValue = Swift::UInt8
+  public var rawValue: Swift::UInt8 {
+    get
+  }
+}
 public struct FaceAnalysisSettings : Swift::Sendable {
   public var facePositionThresholds: BiometricsEngine::FacePositionThresholds
   public var lightingThresholds: BiometricsEngine::LightingThresholds
   public var livenessFramesCount: Swift::UInt32
-  public init(facePositionThresholds: BiometricsEngine::FacePositionThresholds = .init(), lightingThresholds: BiometricsEngine::LightingThresholds = .init(), livenessFramesCount: Swift::UInt32? = nil)
+  public var movementGuidance: BiometricsEngine::MovementGuidance
+  public init(facePositionThresholds: BiometricsEngine::FacePositionThresholds = .init(), lightingThresholds: BiometricsEngine::LightingThresholds = .init(), livenessFramesCount: Swift::UInt32? = nil, movementGuidance: BiometricsEngine::MovementGuidance = .disabled)
 }
 public enum SessionLoadError : Swift::UInt8, Swift::Error, Swift::Sendable {
   case invalidSettings
@@ -271,6 +282,9 @@ extension BiometricsEngine::FrameStatus : Swift::RawRepresentable {}
 extension BiometricsEngine::FaceFeedback : Swift::Equatable {}
 extension BiometricsEngine::FaceFeedback : Swift::Hashable {}
 extension BiometricsEngine::FaceFeedback : Swift::RawRepresentable {}
+extension BiometricsEngine::MovementGuidance : Swift::Equatable {}
+extension BiometricsEngine::MovementGuidance : Swift::Hashable {}
+extension BiometricsEngine::MovementGuidance : Swift::RawRepresentable {}
 extension BiometricsEngine::SessionLoadError : Swift::Equatable {}
 extension BiometricsEngine::SessionLoadError : Swift::Hashable {}
 extension BiometricsEngine::SessionLoadError : Swift::RawRepresentable {}

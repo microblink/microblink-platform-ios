@@ -6,11 +6,11 @@
 	<dict>
 		<key>ios-arm64-simulator/MicroblinkPlatformEngine.framework/Info.plist</key>
 		<data>
-		YmOW1I/W3gy43g8Se2fRs1BgTsk=
+		xJYGdl6aqz/g7+h0HpIUcjXt2D0=
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatformEngine.framework/MicroblinkPlatformEngine</key>
 		<data>
-		2o13rtM4f9lBA6DBGGZ6q/AyYBE=
+		OSP8Z9JbA3Zfpg9BTkP5Ra5fPt8=
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatformEngine.framework/Modules/MicroblinkPlatformEngine.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -34,15 +34,15 @@
 		</data>
 		<key>ios-arm64-simulator/MicroblinkPlatformEngine.framework/_CodeSignature/CodeResources</key>
 		<data>
-		rb3Tw/67DciJ+3dzQ8flhX6cglQ=
+		28mqbXSLrpeXy1dr8uKaovhDyVE=
 		</data>
 		<key>ios-arm64/MicroblinkPlatformEngine.framework/Info.plist</key>
 		<data>
-		Knuue/fl4co+I/sIplRlEawtVrc=
+		NW2DnXsPurUeU9v79h/fUOxnkYk=
 		</data>
 		<key>ios-arm64/MicroblinkPlatformEngine.framework/MicroblinkPlatformEngine</key>
 		<data>
-		3g5p2wKv5vIBDEYBki4Ge8NG4kU=
+		GsuVhlhb55pVJ5FQGfVS/I3BJVI=
 		</data>
 		<key>ios-arm64/MicroblinkPlatformEngine.framework/Modules/MicroblinkPlatformEngine.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -71,14 +71,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			C93t54hZ+lhbWnkbhsPdCMlPipzG51xWBrA5z504tN0=
+			1d1TJM7wwY4DG4Q1PUE8jxk7n5MX+txwkBbfrgwpaag=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/MicroblinkPlatformEngine.framework/MicroblinkPlatformEngine</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GzvT1ycMOTn8S3FUPTKMRVAeGt8nVCwL2exYkvckvjM=
+			uBIEz+DuAyqVS2yPqe9boVUC9sM8okhaz9YsbXuhwW4=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/MicroblinkPlatformEngine.framework/Modules/MicroblinkPlatformEngine.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -120,21 +120,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			U4qP9YJgNY6HaY3ikJ6e3gjOr1+UZetdytiI2g8VIS4=
+			TNuVm2t5I1DmS/GK2ZuuAosm2sGVfFWtC6y4HH4u9Zo=
 			</data>
 		</dict>
 		<key>ios-arm64/MicroblinkPlatformEngine.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zsRtc2xZ3lHAAekNLAPBbdYlXuE0Vwn1zuxyricJSLQ=
+			R2wKMAzq5Ueq20KKA49M5mRuhaFT3z/0AyeVaecVi50=
 			</data>
 		</dict>
 		<key>ios-arm64/MicroblinkPlatformEngine.framework/MicroblinkPlatformEngine</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oI72WQoKLI9zCIJDLdsTjRNGdmdajT0iH8zzlPPRFRE=
+			x6Xnd5gcJhayIknkmgnInRNnV2v/OBSuphvfk5Tt0w0=
 			</data>
 		</dict>
 		<key>ios-arm64/MicroblinkPlatformEngine.framework/Modules/MicroblinkPlatformEngine.swiftmodule/arm64-apple-ios.abi.json</key>
