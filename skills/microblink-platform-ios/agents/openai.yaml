@@ -1,0 +1,3 @@
+interface:
+  display_name: "Microblink Platform for iOS"
+  short_description: "Integrate v2 in SwiftUI or migrate Microblink Platform from v1"
