@@ -19,11 +19,11 @@ Read the selected reference before editing. Reuse existing v2 setup and avoid du
 
 ## Configure the app target
 
-This skill targets [v2.0.0](https://github.com/microblink/microblink-platform-ios/tree/v2.0.0). Respect a requested or already resolved v2 version and check its public interfaces, `Package.swift`, README and samples for differences. Do not downgrade an existing integration.
+This skill targets [v2.0.1](https://github.com/microblink/microblink-platform-ios/tree/v2.0.1). Respect a requested or already resolved v2 version and check its public interfaces, `Package.swift`, README and samples for differences. Do not downgrade an existing integration.
 
 1. Check for **iOS 17+** and an arm64 simulator or device. Flag lower deployment targets before dropping OS support. Set a meaningful `NSCameraUsageDescription` in the host Info.plist or `INFOPLIST_KEY_NSCameraUsageDescription` for generated plists in each configuration.
-2. Prefer Swift Package Manager for a new integration. In Xcode add `https://github.com/microblink/microblink-platform-ios.git` with Exact Version `2.0.0` for this release. In a manifest use `.package(url: "https://github.com/microblink/microblink-platform-ios.git", exact: "2.0.0")`. Add a target dependency such as `.product(name: "MicroblinkPlatformEngine", package: "microblink-platform-ios")` for each required product. Edit the generator configuration if applicable. Resolve dependencies and preserve unrelated pins.
-3. Link the products below to the app. Each is a separate binary product in the [package manifest](https://github.com/microblink/microblink-platform-ios/blob/v2.0.0/Package.swift). Include the face pair if workflows can request face capture or their steps are unknown.
+2. Prefer Swift Package Manager for a new integration. In Xcode add `https://github.com/microblink/microblink-platform-ios.git` with Exact Version `2.0.1` for this release. In a manifest use `.package(url: "https://github.com/microblink/microblink-platform-ios.git", exact: "2.0.1")`. Add a target dependency such as `.product(name: "MicroblinkPlatformEngine", package: "microblink-platform-ios")` for each required product. Edit the generator configuration if applicable. Resolve dependencies and preserve unrelated pins.
+3. Link the products below to the app. Each is a separate binary product in the [package manifest](https://github.com/microblink/microblink-platform-ios/blob/v2.0.1/Package.swift). Include the face pair if workflows can request face capture or their steps are unknown.
 
 | When | Products to add |
 | --- | --- |

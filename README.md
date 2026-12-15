@@ -53,7 +53,7 @@ With the [Skills CLI](https://github.com/vercel-labs/skills), run this command f
 npx skills add microblink/microblink-platform-ios --skill microblink-platform-ios
 ```
 
-You can also copy the entire [skill folder](skills/microblink-platform-ios) from this repository's main branch into your agent's skills directory. For [Codex](https://developers.openai.com/codex/skills/), the project path is `.agents/skills/microblink-platform-ios/SKILL.md` with `references/` alongside it.
+You can also copy the entire [skill folder](skills/microblink-platform-ios) from this repository's main branch into your agent's skills directory. For [Codex](https://developers.openai.com/codex/skills/), the project path is `.agents/skills/microblink-platform-ios/SKILL.md` with `references/` alongside it. For [Claude Code](https://code.claude.com/docs/en/skills), use `.claude/skills/microblink-platform-ios/SKILL.md`.
 
 Open your app in the agent and try one of these prompts.
 

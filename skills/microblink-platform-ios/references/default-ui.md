@@ -70,7 +70,7 @@ struct VerificationEntry: View {
 }
 ```
 
-Create a new flow only when a new transaction arrives. Never replace the token in an active view. If the next destination is another modal, present it after the cover's `onDismiss`. See the [SwiftUI sample](https://github.com/microblink/microblink-platform-ios/blob/v2.0.0/Samples/MicroblinkPlatformSampleSwiftUI/MicroblinkPlatformSampleSwiftUI/ContentView.swift) for coordinating starts and events.
+Create a new flow only when a new transaction arrives. Never replace the token in an active view. If the next destination is another modal, present it after the cover's `onDismiss`. See the [SwiftUI sample](https://github.com/microblink/microblink-platform-ios/blob/v2.0.1/Samples/MicroblinkPlatformSampleSwiftUI/MicroblinkPlatformSampleSwiftUI/ContentView.swift) for coordinating starts and events.
 
 ## Implement the app's event handler
 
@@ -88,6 +88,6 @@ Keep the verification experience in SwiftUI. If the existing controller already 
 
 ## Branding and checks
 
-If requested, configure `MicroblinkPlatformTheme.shared` on the main actor before creating the view. Use SwiftUI `Color`, `Font` and `Image`. Use `localizationBundle`, `localizationTableName` and existing [mb-mp- keys](https://github.com/microblink/microblink-platform-ios/blob/v2.0.0/Localization/Localizable.xcstrings). Scanner styling is separate from `primaryColor`. Set `documentScannerAppearance`, `cardScannerAppearance` and `faceCaptureAppearance` on the theme. An explicit scanner appearance in `EngineConfiguration` replaces that whole theme default.
+If requested, configure `MicroblinkPlatformTheme.shared` on the main actor before creating the view. Use SwiftUI `Color`, `Font` and `Image`. Use `localizationBundle`, `localizationTableName` and existing [mb-mp- keys](https://github.com/microblink/microblink-platform-ios/blob/v2.0.1/Localization/Localizable.xcstrings). Scanner styling is separate from `primaryColor`. Set `documentScannerAppearance`, `cardScannerAppearance` and `faceCaptureAppearance` on the theme. An explicit scanner appearance in `EngineConfiguration` replaces that whole theme default.
 
 Check that a card event leaves the flow visible, that one terminal event closes only its own presentation, and that stale callbacks cannot close a new transaction. Test camera denial, scanner dismissal, result confirmation and return to the original app screen.

@@ -4,7 +4,7 @@ Build the app's overview, input, permission, error, progress and result screens 
 
 ## Own one session per transaction
 
-Adapt this host model to the app. It guards startup and cancellation across suspension points. The app supplies the screens and chooses when each action is available. The [custom sample](https://github.com/microblink/microblink-platform-ios/tree/v2.0.0/Samples/MicroblinkPlatformSampleCustomUI/MicroblinkPlatformSampleCustomUI) shows a complete renderer, drafts and pickers. Its `StudioEvent` is sample code.
+Adapt this host model to the app. It guards startup and cancellation across suspension points. The app supplies the screens and chooses when each action is available. The [custom sample](https://github.com/microblink/microblink-platform-ios/tree/v2.0.1/Samples/MicroblinkPlatformSampleCustomUI/MicroblinkPlatformSampleCustomUI) shows a complete renderer, drafts and pickers. Its `StudioEvent` is sample code.
 
 ```swift
 import Combine
@@ -161,7 +161,7 @@ Use `UploadFile(contentType:fileName:source:)` with accurate MIME type and `.dat
 ## Recover and test
 
 - Require `recoverable == true` **and** a recognized retry action. Otherwise offer Close.
-- For `.callNextWithoutInput`, Retry advances with `.none`. The engine can poll an uncertain delivery. Do not reopen or resend potentially accepted input. For a recoverable scanner error matching `.stepValidation(.stepCanceled, _)`, return to the overview so the user can continue again.
+- For `.callNextWithoutInput`, Retry advances with `.none`. The engine can poll an uncertain delivery. Do not reopen or resend potentially accepted input. When the failed call was Continue on an `.engineStep`, including the user closing the scanner (`.stepValidation(.stepCanceled, _)`), return to the overview like the default UI. Its Continue advances with `.none` and presents the scanner again.
 - For `.resubmitHostInput(let kind)`, restore the matching draft for correction. Show `.invalidFormInput` by field and `.invalidUploadInput` by picker. Retain drafts and files on transport failure. On a service upload rejection, clear rejected files and keep document selection.
 
 In tests, inject a `startSession` closure returning `.success(SessionStart(session: fake, first: first))` with a scripted `Session`. Include a failed first result, opening input with zero advances, double Continue, both retry actions, permission return, repicking a rejected upload, card output on the final step and closure during startup or an in-flight call.
