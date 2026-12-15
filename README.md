@@ -41,7 +41,7 @@ Make sure that you use a compatible Workflow version for the MicroblinkPlatform 
 
 - File > Swift Packages > Add Package Dependency
 - Add https://github.com/microblink/microblink-platform-ios.git
-- Select **Exact Version**, add latest released version
+- Add **1.10.4** Version
 
 ### Clone
 

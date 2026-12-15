@@ -1,5 +1,8 @@
 # Transition Guide
 
+## v1.10.4
+- No changes
+
 ## v1.10.3
 ### Breaking changes
 - Github organization and Swift package has been changed from `MicroblinkPlatform` to `microblink`:
