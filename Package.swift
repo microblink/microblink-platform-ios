@@ -44,8 +44,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MicroblinkPlatform",
-            url: "https://github.com/microblink/microblink-platform-ios/releases/download/v1.10.3/MicroblinkPlatform.xcframework.zip",
-            checksum: "376178b155b653417bd02803d6e69267a9d3710e2bef483af010bbfb902ba298"
+            url: "https://github.com/microblink/microblink-platform-ios/releases/download/v1.10.4/MicroblinkPlatform.xcframework.zip",
+            checksum: "70e386f5cc9d553be53dbddb329dfe7fdf02d4d6aca8dafe45217eb32e392544"
         ),
         .binaryTarget(
             name: "BlinkIDVerifyUX",

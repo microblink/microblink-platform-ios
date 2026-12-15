@@ -1,5 +1,9 @@
 # Release notes
 
+## v1.10.4
+### Bugfixes
+- Fixed issue with Document Scan and/or Verify loading between steps
+
 ## v1.10.3
 ### Improvements
 - Improved accessibility support
