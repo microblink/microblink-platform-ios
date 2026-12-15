@@ -13,6 +13,7 @@ Microblink Platform iOS SDK runs identity verification workflows with document s
 
 - [Requirements](#requirements)
 - [MicroblinkPlatform Server compatibility](#microblinkplatform-server-compatibility)
+- [Integrate with an AI coding agent](#integrate-with-an-ai-coding-agent)
 - [SDK integration](#sdk-integration)
   - [Swift Package Manager](#swift-package-manager)
   - [Clone](#clone)
@@ -39,6 +40,28 @@ Return the transaction's `sdkConfiguration` string to your app and pass it uncha
 
 > [!IMPORTANT]
 > You need a configured workflow and access to the Microblink Platform API. [Contact Microblink](https://microblink.com/contact-us/) to obtain access.
+
+## Integrate with an AI coding agent
+
+The [Microblink Platform iOS skill](skills/microblink-platform-ios/SKILL.md) helps your agent add v2 or migrate an existing v1 integration. It always recommends **SwiftUI** for both the default UI and custom workflow screens. An existing UIKit app can present the SwiftUI flow in a `UIHostingController`.
+
+Install the skill once in **your app repository**. Adding the Swift package alone does not install the skill.
+
+With the [Skills CLI](https://github.com/vercel-labs/skills), run this command from your app's root and select your coding agent.
+
+```sh
+npx skills add microblink/microblink-platform-ios --skill microblink-platform-ios
+```
+
+You can also copy the entire [skill folder](skills/microblink-platform-ios) from this repository's main branch into your agent's skills directory. For [Codex](https://developers.openai.com/codex/skills/), the project path is `.agents/skills/microblink-platform-ios/SKILL.md` with `references/` alongside it. For [Claude Code](https://code.claude.com/docs/en/skills), use `.claude/skills/microblink-platform-ios/SKILL.md`.
+
+Open your app in the agent and try one of these prompts.
+
+- “Implement MicroblinkPlatform in my iOS application.” The skill uses the default UI for a new integration.
+- “Build custom SwiftUI verification screens using MicroblinkPlatformEngine.”
+- “Upgrade MicroblinkPlatform from v1 to v2 using SwiftUI and preserve our navigation and result handling.”
+
+If your app already has a consent screen and a backend method that returns `sdkConfiguration`, point the agent to them. Otherwise, see [server compatibility](#microblinkplatform-server-compatibility) for the backend work needed before a live verification. Keep credentials and real transaction tokens out of prompts.
 
 ## SDK integration
 
